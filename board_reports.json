@@ -1,0 +1,205 @@
+{
+  "305709782": {
+    "pipe_name": "Creative",
+    "report_id": "301092669",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302662734",
+    "review_parent_relation_name": "Review tasks",
+    "completed_review_phase_id": "339432385",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "343519139",
+      "334083926",
+      "334115549"
+    ],
+    "parent_terminal_phase_names": [
+      "Job Closure",
+      "Completed",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "305766460": {
+    "pipe_name": "Retail",
+    "report_id": "301093127",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302685084",
+    "review_parent_relation_name": "Connected tasks",
+    "completed_review_phase_id": "339449228",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "completed_review_phase_routes": {
+      "339263809": [
+        "343519164",
+        "339449228"
+      ]
+    },
+    "parent_terminal_phase_ids": [
+      "339263809",
+      "343519164",
+      "339114442",
+      "334441985"
+    ],
+    "parent_terminal_phase_names": [
+      "Finance Recon",
+      "Job Closure",
+      "Completed Jobs",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "305709783": {
+    "pipe_name": "Strategy",
+    "report_id": "301093128",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302848474",
+    "review_parent_relation_name": "Tasks",
+    "completed_review_phase_id": "339449271",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "334083807",
+      "334104411"
+    ],
+    "parent_terminal_phase_names": [
+      "Completed",
+      "Job Closure",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "305743818": {
+    "pipe_name": "Media",
+    "report_id": "301093129",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302676440",
+    "review_parent_relation_name": "Job Tasks",
+    "completed_review_phase_id": "339449270",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "338969735",
+      "334328117",
+      "334296716"
+    ],
+    "parent_terminal_phase_names": [
+      "Media Recon and Job Closure",
+      "Completed",
+      "Job Closure",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "305787071": {
+    "pipe_name": "Production",
+    "report_id": "301093132",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302862994",
+    "review_parent_relation_name": "Review tasks",
+    "completed_review_phase_id": "339449227",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "334575488",
+      "343519162",
+      "334575367",
+      "334575366"
+    ],
+    "parent_terminal_phase_names": [
+      "Production Recon and Billing",
+      "Job Closure",
+      "Completed",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "306828440": {
+    "pipe_name": "Events and Activations",
+    "report_id": "301093133",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "303032274",
+    "review_parent_relation_name": "Events & Activations Tasks",
+    "completed_review_phase_id": "341169658",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "341169659",
+      "341169652",
+      "341169656"
+    ],
+    "parent_terminal_phase_names": [
+      "Finance Recon",
+      "Completed",
+      "Job Closure",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "306773031": {
+    "pipe_name": "PR Management",
+    "report_id": "301093134",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "303004153",
+    "review_parent_relation_name": "Tasks",
+    "completed_review_phase_id": "340849027",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "340860117",
+      "340849021",
+      "340849025"
+    ],
+    "parent_terminal_phase_names": [
+      "Finance Recon",
+      "Completed",
+      "Job Closure",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  },
+  "305723961": {
+    "pipe_name": "Social Community Management",
+    "report_id": "301093135",
+    "report_name": "Active Review Tasks",
+    "review_parent_relation_id": "302666960",
+    "review_parent_relation_name": "Connected Tasks",
+    "completed_review_phase_id": "339449272",
+    "completed_review_phase_name": "Completed Review Tasks",
+    "parent_terminal_phase_ids": [
+      "334170561",
+      "334170562"
+    ],
+    "parent_terminal_phase_names": [
+      "Completed",
+      "Job Closure",
+      "Recon and Billing",
+      "Cancelled",
+      "Canceled"
+    ],
+    "parent_terminal_phase_contains": [
+      "Finance Recon"
+    ]
+  }
+}

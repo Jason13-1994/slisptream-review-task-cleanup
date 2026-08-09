@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+
+# Generated cleanup artifacts are operational data, not source code.
+reports/
+review_cleanup_candidates*.csv
+review_cleanup_updates*.csv
+active_review_tasks*.xlsx
